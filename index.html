@@ -3,119 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Life Assistance | Assistenza Domiciliare O.S.S.</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-    
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    
+    <title>Best Life Assistance | Assistenza Domiciliare Roma</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        heading: ['Poppins', 'sans-serif'],
-                        body: ['Open Sans', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            dark: '#0f172a',    /* Azul muy oscuro */
-                            primary: '#1e3a8a', /* Azul médico principal */
-                            light: '#f8fafc',   /* Fondo claro */
-                            cta: '#4ade80',     /* Verde del mockup */
-                            ctaHover: '#22c55e',
-                            footer: '#114a82'   /* Azul del footer del mockup */
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
-        html { scroll-behavior: smooth; }
-        /* Ajuste para la imagen de fondo del Hero */
-        .hero-section {
-            background-image: linear-gradient(to right, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 40%, rgba(255,255,255,0) 60%), url('https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&q=80&w=1920');
-            background-size: cover;
-            background-position: center right;
-        }
-        .highlight-blue {
-            background-color: #1e3a8a;
-            color: white;
-            padding: 0 10px;
-            display: inline-block;
-        }
-        .whatsapp-float:hover { transform: translateY(-5px) scale(1.05); }
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); }
+        .whatsapp-btn { transition: all 0.3s ease; }
+        .whatsapp-btn:hover { transform: scale(1.1); }
     </style>
 </head>
-<body class="font-body text-gray-800 bg-white">
+<body class="text-gray-800 bg-white">
 
-    <nav class="bg-white sticky top-0 z-50 shadow-sm">
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <div class="flex items-center space-x-2">
-                <div class="text-brand-primary font-heading font-extrabold text-3xl tracking-tighter">BLA</div>
-                <div class="flex flex-col border-l-2 border-gray-300 pl-2">
-                    <span class="font-heading font-bold text-sm text-brand-primary leading-none">Best Life</span>
-                    <span class="font-heading font-semibold text-sm text-brand-dark leading-none">Assistance</span>
-                </div>
+                <div class="bg-blue-600 text-white p-2 rounded-lg font-bold text-xl">BLA</div>
+                <span class="text-xl font-bold tracking-tight text-blue-900">Best Life <span class="text-blue-500">Assistance</span></span>
             </div>
-            
-            <div class="hidden md:flex items-center space-x-8 font-heading font-semibold text-gray-700 text-sm">
-                <a href="#chi-siamo" class="hover:text-brand-primary transition">Chi Siamo</a>
-                <a href="#servizi" class="hover:text-brand-primary transition">Servizi</a>
-                <a href="#contatti" class="hover:text-brand-primary transition">Contatti</a>
-                <div class="flex items-center text-brand-dark">
-                    <i class="fas fa-phone-alt mr-2 text-gray-400"></i>
-                    <span>+39 3711160111</span>
-                </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#servizi" class="hover:text-blue-600">Servizi</a>
+                <a href="#chi-siamo" class="hover:text-blue-600">Chi Siamo</a>
+                <a href="#contatti" class="hover:text-blue-600">Contatti</a>
             </div>
-            
-            <div class="md:hidden text-2xl text-brand-dark">
-                <i class="fas fa-bars"></i>
-            </div>
+            <a href="tel:+393711160111" class="hidden md:block bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition">
+                Chiama Ora
+            </a>
         </div>
     </nav>
 
-    <header class="hero-section relative py-24 md:py-32 lg:py-40">
-        <div class="container mx-auto px-6 relative z-10">
-            <div class="max-w-xl">
-                <h1 class="font-heading font-bold text-5xl md:text-6xl text-brand-dark leading-tight mb-4">
-                    La migliore<br>
-                    assistenza<br>
-                    <span class="highlight-blue my-2">per le persone</span><br>
-                    che ami.
+    <header class="hero-gradient py-12 md:py-20 lg:py-28">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <span class="text-blue-600 font-bold tracking-wider uppercase text-sm">Assistenza Domiciliare a Roma</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-blue-950 mt-4 leading-tight">
+                    La migliore assistenza per le persone che ami
                 </h1>
-                <div class="mt-8">
-                    <a href="#contatti" class="inline-block bg-brand-cta hover:bg-brand-ctaHover text-white font-heading font-bold text-lg px-8 py-3 rounded-full shadow-lg transition">
-                        contattaci
+                <p class="text-lg text-gray-600 mt-6 leading-relaxed">
+                    Offriamo supporto professionale con operatori OSS qualificati. Umanità, onestà e responsabilità al servizio della tua famiglia.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contatti" class="bg-blue-600 text-white text-center px-8 py-4 rounded-xl font-bold shadow-lg shadow-blue-200 hover:bg-blue-700 transition">
+                        Richiedi un Preventivo
+                    </a>
+                    <a href="#servizi" class="bg-white border border-gray-200 text-center px-8 py-4 rounded-xl font-bold hover:bg-gray-50 transition">
+                        Scopri i Servizi
                     </a>
                 </div>
-                <div class="mt-6 font-body text-gray-700 text-lg">
-                    <p>Non sei solo, noi ci siamo.</p>
-                    <p>La nostra esperienza al tuo servizio.</p>
+            </div>
+            
+            <div class="relative order-1 md:order-2 mb-8 md:mb-0">
+                <div class="rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&q=80&w=800" alt="Assistenza Domiciliare" class="w-full h-72 md:h-[500px] object-cover">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
+                    <p class="text-blue-600 font-bold text-2xl">H24</p>
+                    <p class="text-gray-500 text-sm italic">Sempre al tuo fianco</p>
                 </div>
             </div>
         </div>
     </header>
 
-    <section id="chi-siamo" class="py-20 bg-white">
-        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
-            <div>
-                <h2 class="font-heading font-bold text-4xl text-brand-dark mb-6">Chi siamo</h2>
-                <p class="mb-4 text-gray-600 leading-relaxed text-sm">
-                    Il progetto di assistenza domiciliare a Roma Best Life Assistance (BLA) è nato per offrire la Migliore Assistenza alla Persona nel momento del bisogno. Comprendiamo il valore della Vita e per questo insieme a voi disegniamo il miglior piano.
-                </p>
-                <p class="text-gray-600 leading-relaxed text-sm">
-                    Un team di qualificati OSS con migliore assistenza qualificato essere costantemente aggiornato. Mettiamo a vostra disposizione i nostri valori: umanità, onestà, responsabilità e la nostra professionalità in ogni momento del giorno o della notte.
-                </p>
-            </div>
-            <div class="relative p-4">
-                <div class="absolute inset-0 bg-green-50 rounded-3xl transform translate-x-4 translate-y-4 -z-10"></div>
-                <div class="rounded-3xl overflow-hidden border-2 border-brand-primary shadow-xl">
-                    <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&q=80&w=800" alt="Assistenza Anziani" class="w-full h-full object-cover">
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div class="p-8">
+                    <div class="text-blue-500 text-4xl mb-4"><i class="fas fa-heart"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Empatia</h3>
+                    <p class="text-gray-600">Lavoriamo per passione e per il benessere psicofisico dell'assistito.</p>
+                </div>
+                <div class="p-8">
+                    <div class="text-blue-500 text-4xl mb-4"><i class="fas fa-user-shield"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Professionalità</h3>
+                    <p class="text-gray-600">Personale OSS esclusivamente qualificato e con anni di esperienza.</p>
+                </div>
+                <div class="p-8">
+                    <div class="text-blue-500 text-4xl mb-4"><i class="fas fa-clock"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Immediatezza</h3>
+                    <p class="text-gray-600">Interventi rapidi per garantire subito la salute del tuo caro.</p>
                 </div>
             </div>
         </div>
@@ -123,140 +89,95 @@
 
     <section id="servizi" class="py-20 bg-gray-50">
         <div class="container mx-auto px-6">
-            <h2 class="font-heading font-bold text-4xl text-brand-dark text-center mb-16">Servizi</h2>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-                <div class="bg-white rounded-2xl overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1586940954930-cbabf8c05562?auto=format&fit=crop&q=80&w=600" alt="Cure igieniche" class="w-full h-48 object-cover rounded-t-2xl">
-                    <div class="p-6">
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Cure igieniche</h4>
-                        <p class="text-gray-600 text-sm">Cure igieniche e assistenza compassionevole di ogni necessità quotidiana.</p>
-                    </div>
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-950">I Nostri Servizi a Roma</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <i class="fas fa-house-user text-blue-500 text-2xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-3">Igiene e Vestizione</h4>
+                    <p class="text-gray-600">Cure igieniche quotidiane e supporto nella vestizione con massima dignità.</p>
                 </div>
-                <div class="bg-white rounded-2xl overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&q=80&w=600" alt="Terapia" class="w-full h-48 object-cover rounded-t-2xl">
-                    <div class="p-6">
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Terapia</h4>
-                        <p class="text-gray-600 text-sm">Cure rigorose e aiuto medico, accompagnamento nelle cure e alla medicazione.</p>
-                    </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <i class="fas fa-walking text-blue-500 text-2xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-3">Deambulazione</h4>
+                    <p class="text-gray-600">Assistenza nella movimentazione e supporto alla mobilità sicura.</p>
                 </div>
-                <div class="bg-white rounded-2xl overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600" alt="Deambulazione" class="w-full h-48 object-cover rounded-t-2xl">
-                    <div class="p-6">
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Deambulazione</h4>
-                        <p class="text-gray-600 text-sm">Deambulazione in vita a chi è in difficoltà, con ausili per muoversi in casa.</p>
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&q=80&w=600" alt="Compagnia" class="w-full h-48 object-cover rounded-t-2xl">
-                    <div class="p-6">
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Compagnia</h4>
-                        <p class="text-gray-600 text-sm">Supporto morale e conversazione per mantenere attiva la mente.</p>
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=600" alt="Parametri vitali" class="w-full h-48 object-cover rounded-t-2xl">
-                    <div class="p-6">
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Parametri Vitali</h4>
-                        <p class="text-gray-600 text-sm">Monitoraggio costante della pressione e dello stato di salute generale.</p>
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&q=80&w=600" alt="Pasti" class="w-full h-48 object-cover rounded-t-2xl">
-                    <div class="p-6">
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Somministrazione Pasti</h4>
-                        <p class="text-gray-600 text-sm">Aiuto nella preparazione e somministrazione dei pasti giornalieri.</p>
-                    </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <i class="fas fa-pills text-blue-500 text-2xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-3">Monitoraggio Terapia</h4>
+                    <p class="text-gray-600">Controllo dei parametri vitali e supporto nella somministrazione terapie.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <section class="py-20 bg-white">
-        <div class="container mx-auto px-6">
-            <div class="mb-12">
-                <h3 class="font-heading font-bold text-2xl text-brand-dark">Perché scegliere noi</h3>
-                <h2 class="font-heading font-bold text-3xl text-brand-dark mt-2">Valori</h2>
-            </div>
-            
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="flex items-start">
-                    <i class="far fa-user text-brand-primary text-2xl mr-4 mt-1"></i>
-                    <div>
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Umanità</h4>
-                        <p class="text-gray-600 text-sm">Umanità costante e compassione in ogni momento di presenza alla persona assistita.</p>
-                    </div>
-                </div>
-                <div class="flex items-start">
-                    <i class="fas fa-hand-holding-heart text-brand-primary text-2xl mr-4 mt-1"></i>
-                    <div>
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Onestà</h4>
-                        <p class="text-gray-600 text-sm">Comportamento etico e trasparenza totale con le famiglie durante l'assistenza.</p>
-                    </div>
-                </div>
-                <div class="flex items-start">
-                    <i class="far fa-check-circle text-brand-primary text-2xl mr-4 mt-1"></i>
-                    <div>
-                        <h4 class="font-heading font-bold text-xl text-brand-dark mb-2">Responsabilità</h4>
-                        <p class="text-gray-600 text-sm">Responsabilità profonda nell'assumere la cura, essenziale e imprescindibile.</p>
-                    </div>
-                </div>
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-blue-950 mb-12">Cosa dicono di noi</h2>
+            <div class="max-w-3xl mx-auto bg-blue-50 p-10 rounded-3xl relative">
+                <i class="fas fa-quote-left absolute top-6 left-6 text-blue-200 text-5xl"></i>
+                <p class="text-xl italic text-gray-700 leading-relaxed relative z-10">
+                    "Grazie per essermi stati vicino nel momento più difficile della mia vita. Professionalità e un'umanità fuori dal comune."
+                </p>
+                <p class="mt-6 font-bold text-blue-900">— Carla, Roma</p>
             </div>
         </div>
     </section>
 
-    <footer id="contatti" class="bg-brand-footer text-white pt-16 pb-6">
-        <div class="container mx-auto px-6">
-            <div class="grid md:grid-cols-2 gap-8 lg:gap-16 mb-16">
+    <section id="contatti" class="py-20 bg-blue-950 text-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-4xl font-bold mb-6">Contattaci Oggi</h2>
+                <p class="text-blue-200 mb-8">Siamo pronti ad ascoltare le tue necessità e a disegnare un piano personalizzato h24 o a ore.</p>
                 
-                <div class="bg-white p-8 rounded-2xl shadow-xl">
-                    <h3 class="font-heading font-bold text-2xl text-brand-dark mb-6">Chiedi informazione...</h3>
-                    <form action="#" class="space-y-4">
-                        <div class="grid grid-cols-2 gap-4">
-                            <input type="text" placeholder="Name" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-gray-700 focus:outline-none focus:border-brand-primary">
-                            <input type="email" placeholder="Email" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-gray-700 focus:outline-none focus:border-brand-primary">
-                        </div>
-                        <textarea placeholder="Chiedi informazione..." rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-gray-700 focus:outline-none focus:border-brand-primary"></textarea>
-                        <button type="submit" class="bg-brand-cta hover:bg-brand-ctaHover text-white font-heading font-bold py-2 px-8 rounded-lg transition mt-2">
-                            Contatti
-                        </button>
-                    </form>
-                </div>
-
-                <div class="bg-[#e8f1f5] text-brand-dark p-8 rounded-2xl shadow-xl flex flex-col justify-between relative overflow-hidden">
-                    <div class="relative z-10">
-                        <h3 class="font-heading font-bold text-2xl mb-8">Contatti</h3>
-                        
-                        <div class="space-y-6">
-                            <div class="flex items-center">
-                                <i class="fas fa-phone-alt text-brand-primary text-xl mr-4"></i>
-                                <span class="font-heading font-semibold text-lg">+39 3711160111</span>
-                            </div>
-                            <div class="flex items-start">
-                                <i class="far fa-envelope text-brand-primary text-xl mr-4 mt-1"></i>
-                                <div>
-                                    <span class="block text-sm text-gray-500">email:</span>
-                                    <span class="font-heading font-semibold">info@bestlifeassistance.it</span>
-                                </div>
-                            </div>
-                        </div>
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-blue-800 p-3 rounded-lg"><i class="fas fa-phone-alt"></i></div>
+                        <span>+39 371 116 0111</span>
                     </div>
-                    
-                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=300" alt="Infermiere" class="absolute bottom-0 right-0 h-48 w-48 object-cover rounded-tl-full opacity-90">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-blue-800 p-3 rounded-lg"><i class="fas fa-envelope"></i></div>
+                        <span>info@bestlifeassistance.it</span>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-blue-800 p-3 rounded-lg"><i class="fas fa-map-marker-alt"></i></div>
+                        <span>Sede Operativa: Roma</span>
+                    </div>
                 </div>
-
             </div>
-
-            <div class="border-t border-blue-800 pt-6 flex flex-col md:flex-row justify-between text-sm text-blue-200">
-                <p>Copyright © - Best Life Assistance.</p>
-                <a href="#" class="hover:text-white mt-2 md:mt-0">Privacy policy</a>
+            
+            <div class="bg-white text-gray-800 p-8 rounded-3xl shadow-xl">
+                <form action="#" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Nome Completo</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Email</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Come possiamo aiutarti?</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    </div>
+                    <button class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold hover:bg-blue-700 transition">
+                        Invia Messaggio
+                    </button>
+                    <p class="text-xs text-gray-400 mt-4 text-center italic">Accetto la privacy policy ai sensi del GDPR.</p>
+                </form>
             </div>
         </div>
-    </footer>
+    </section>
 
-    <a href="https://wa.me/393711160111" target="_blank" class="whatsapp-float fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center z-50">
-        <i class="fab fa-whatsapp text-3xl"></i>
+    <a href="https://wa.me/393711160111" class="whatsapp-btn fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50">
+        <i class="fab fa-whatsapp"></i>
     </a>
+
+    <footer class="bg-gray-100 py-10 border-t border-gray-200 text-center text-gray-500 text-sm">
+        <p>Copyright 2024 © Best Life Assistance Roma | P.IVA 17158501001</p>
+    </footer>
 
 </body>
 </html>
