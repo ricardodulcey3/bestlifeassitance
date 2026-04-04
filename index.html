@@ -95,7 +95,6 @@
             </div>
             
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
                 <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition flex flex-col">
                     <img src="https://images.unsplash.com/photo-1586940954930-cbabf8c05562?auto=format&fit=crop&q=80&w=600" alt="Cure igieniche" class="w-full h-48 object-cover">
                     <div class="p-6 flex-grow">
@@ -143,7 +142,6 @@
                         <p class="text-gray-600 text-sm">Aiuto nella preparazione e somministrazione dei pasti giornalieri.</p>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
@@ -197,7 +195,7 @@
                         <label class="block text-sm font-semibold mb-2">Come possiamo aiutarti?</label>
                         <textarea rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
                     </div>
-                    <button class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold hover:bg-blue-700 transition">
+                    <button type="button" class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold hover:bg-blue-700 transition">
                         Invia Messaggio
                     </button>
                     <p class="text-xs text-gray-400 mt-4 text-center italic">Accetto la privacy policy ai sensi del GDPR.</p>
@@ -213,6 +211,59 @@
     <footer class="bg-gray-100 py-10 border-t border-gray-200 text-center text-gray-500 text-sm">
         <p>Copyright 2024 © Best Life Assistance Roma | P.IVA 17158501001</p>
     </footer>
+
+    <div id="cookie-banner" class="fixed bottom-0 inset-x-0 bg-blue-950/95 backdrop-blur-md border-t border-blue-800 text-white py-4 px-6 z-[60] transform translate-y-full transition-transform duration-500 ease-in-out hidden">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-sm text-blue-100 text-center md:text-left">
+                Utilizziamo i cookie per migliorare la tua esperienza sul nostro sito. Continuando a navigare, accetti la nostra <a href="#" class="underline text-white font-semibold hover:text-blue-300 transition">Privacy Policy</a> e l'uso dei cookie.
+            </p>
+            <div class="flex gap-4 shrink-0">
+                <button id="accept-cookies" class="bg-blue-600 hover:bg-blue-500 text-white px-6 py-2 rounded-lg font-semibold transition shadow-lg">
+                    Accetto
+                </button>
+                <button id="close-cookies" class="text-blue-300 hover:text-white px-4 py-2 font-medium transition">
+                    Rifiuta
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const cookieBanner = document.getElementById("cookie-banner");
+            const acceptBtn = document.getElementById("accept-cookies");
+            const closeBtn = document.getElementById("close-cookies");
+
+            // Verifica si el usuario ya aceptó las cookies previamente
+            if (!localStorage.getItem("cookiesAccepted")) {
+                // Quita la clase 'hidden' para que exista en el DOM
+                cookieBanner.classList.remove("hidden");
+                // Un pequeño retraso para que la animación de deslizamiento hacia arriba funcione
+                setTimeout(() => {
+                    cookieBanner.classList.remove("translate-y-full");
+                }, 100);
+            }
+
+            // Función para ocultar el banner
+            function hideBanner() {
+                cookieBanner.classList.add("translate-y-full");
+                setTimeout(() => {
+                    cookieBanner.classList.add("hidden");
+                }, 500); // Espera a que termine la animación antes de ocultarlo del todo
+            }
+
+            // Evento click para Aceptar
+            acceptBtn.addEventListener("click", function() {
+                localStorage.setItem("cookiesAccepted", "true");
+                hideBanner();
+            });
+
+            // Evento click para Rechazar / Cerrar
+            closeBtn.addEventListener("click", function() {
+                hideBanner();
+            });
+        });
+    </script>
 
 </body>
 </html>
